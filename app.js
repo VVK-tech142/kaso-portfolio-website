@@ -33,8 +33,8 @@ const PORTFOLIO_DATA = {
             summary: "A Notion AI agent which notifies Victorian citizens about the delays which affect them and add the best route straight to their calendar so that they're constantly aware of all the delays.",
             tags: ["Typescript", "Python", "CSS", "Astro"],
             fullDetails: [
-                "Engineered a deterministic rigid-body aerodynamics solver running at 240Hz with simulated IMU noise and recursive Kalman state estimation.",
-                "Designed an aviation-grade HUD overlay displaying pitch ladders, velocity vectors, and energy-maneuverability envelopes."
+                "Built a Notion worker that monitors delays and timetables from the public data platform and connected it to the backend, then made our local server publicly accessible as an API (Application Programming Interface) via ngrok. The final phase included integrating the API into a custom Notion worker. Therefore, individuals can be informed in advance regarding any delays and the greatest aspect is that all this information is located in Notion Calendar.",
+                ""
             ]
         },
         {
