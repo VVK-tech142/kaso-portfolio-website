@@ -1,0 +1,24 @@
+{
+    "projects": [
+        {
+            "title": "Observatory Portfolio",
+            "description": "Interactive 3D mountain highway with low-gravity stunt commutes.",
+            "link": "https://github.com/VVK-tech142/kaso-portfolio-website",
+            "date": "December 2026"
+        },
+        {
+            "title": "",
+            "description": "",
+            "link": "",
+            "date": ""
+        }
+    ],
+    "blog": [
+        {
+            "title": "",
+            "date": "",
+            "summary": "",
+            "link": ""
+        }
+    ]
+}
